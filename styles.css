@@ -1,0 +1,36 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0e2136;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+    color: rgb(137, 244, 244);
+    font-size: 20px;
+}
+
+.box {
+    background: #142d4a;
+    height: 200px;
+    width:300px;
+    aspect-ratio: 1/1;
+    border-radius: 10px;
+    position: relative;
+    margin: 20px;
+    transition: transform 0.3s ease-in-out;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.box:hover {
+    transform: translateY(-30px);
+}
